@@ -59,6 +59,9 @@ data is missing). Facts and numbers are never learned: they come from RAG plus a
 - **Verify-and-repair loop:** rule checks on the 3-tool agent send failures back for up to 3 retries. On 29 generated test cases, correct answers rose from 75.9% to 100%.
 - **Reinforcement learning:** PPO agents trained to set replenishment decisions for 4 products and compared with a tuned (s, Q) inventory policy. The tuned (s, Q) policy matched or beat PPO.
 
+## Power BI dashboard
+Built on the DataCo dataset with Power Query cleaning and DAX measures. See [Supply Chain Dashboard (PDF)](Supply%20Chain%20Dashboard.pdf).
+
 ## Evaluation
 Held-out test examples (≤25 per task), answered under each setup. Primary metric per task: numeric answer correct (calculation), valid JSON with correct band (structured_json),
 declined correctly (refusal tasks), ROUGE-L (concept_qa), fraction of required facts present (all others). RAG setups were run only on the three knowledge tasks.
