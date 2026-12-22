@@ -55,6 +55,8 @@ data is missing). Facts and numbers are never learned: they come from RAG plus a
 
   ## Agent and reinforcement learning
 - **LangGraph agent:** a chatbot with 10 LangChain tools that call the inventory, forecasting and risk functions, so numbers come from code, not from the model. Requires `GROQ_API_KEY`.
+- The full 10-tool chatbot is in [supply-chain-assistant-demo](https://github.com/Shreyashree-Mondal/supply-chain-assistant-demo); this repo's `agent.py` has the 3 core inventory tools.
+- **Verify-and-repair loop:** rule checks on the 3-tool agent send failures back for up to 3 retries. On 29 generated test cases, correct answers rose from 75.9% to 100%.
 - **Reinforcement learning:** PPO agents trained to set replenishment decisions for 4 products and compared with a tuned (s, Q) inventory policy. The tuned (s, Q) policy matched or beat PPO.
 
 ## Evaluation
